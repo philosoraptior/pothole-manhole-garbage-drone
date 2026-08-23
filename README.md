@@ -1,13 +1,13 @@
-# 🛣️ RoadEye: AI Road-Hazard Detection Drone Built on Arduino UNO Q
+#  RoadEye: AI Road-Hazard Detection Drone Built on Arduino UNO Q
 
 [![Track: Physical AI Challenge India 2026](https://img.shields.io/badge/Track-Physical%20AI%20Challenge-blue)](https://github.com)
 [![Board: Arduino UNO Q](https://img.shields.io/badge/Board-Arduino%20UNO%20Q-teal)](https://github.com)
 [![Status: Open Source](https://img.shields.io/badge/Status-Open--Source-brightgreen)](https://github.com)
 
-**Team:** [Your Team Name]
-**Track:** Arduino Physical AI Challenge India 2026 (Robu.in × Arduino)
+**Developer** Eshansh Singh
+**Track:** Industrial & Sustainability AI
 **Board:** Arduino UNO Q (Qualcomm® Dragonwing™ QRB2210 + STM32U585)
-**Project Status:** Open-source hardware + software framework
+**Project Status:** 
 
 ---
 
