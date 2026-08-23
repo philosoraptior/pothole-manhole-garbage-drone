@@ -1,0 +1,5 @@
+edge_impulse_linux
+opencv-python
+pyserial
+pynmea2
+numpy
