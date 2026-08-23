@@ -66,28 +66,6 @@ See the full Bill of Materials in the project report for the complete list.
 
 ---
 
-## 📁 Repository Structure
-
-```
-pothole-manhole-garbage-drone/
-├── firmware/
-│   └── drone_detector/
-│       └── drone_detector.ino   # MCU (STM32U585) side — alert firmware
-├── app/
-│   ├── detect.py                # MPU (Linux) side — FOMO inference loop
-│   ├── gps_logger.py            # GPS read + geotagging helper
-│   ├── alert_bridge.py          # sends alert triggers to the MCU side
-│   └── requirements.txt
-├── models/
-│   └── README.md                # where to place the exported .eim model
-├── data/
-│   └── README.md                # dataset notes
-├── LICENSE
-└── README.md
-```
-
----
-
 ## 💻 Quick Start & Software Setup
 
 ### 1. Detection alert firmware (MCU side)
